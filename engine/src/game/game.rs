@@ -46,7 +46,7 @@ impl Game {
         }
     } 
 
-    pub fn new_with_random_opening(random_moves: usize) -> Game {
+    pub fn new_with_random_opening(random_moves: usize) -> (Game, Vec<String>) {
         let board = Board::new();
         let mut hshs = HashMap::new();
         hshs.insert(board.get_board_hsh(), 1);
@@ -58,14 +58,16 @@ impl Game {
         };
 
         let mut rng = rand::rng();
+        let mut uci_moves = Vec::new();
         for _ in 0..random_moves {
             let valid_moves = game.board.generate_all_moves();
             let random_move = valid_moves.choose(&mut rng).unwrap();
+            uci_moves.push(game.piece_move_to_uci(random_move));
             game.do_move(random_move);
             game.try_update_game_enum();
         }
 
-        game
+        (game, uci_moves)
     }
 
     pub fn piece_move_to_uci(&self, pm: &PieceMove) -> String {

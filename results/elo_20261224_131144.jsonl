@@ -1,0 +1,4 @@
+{"bot": "random", "elo": 808}
+{"bot": "mc", "eval": "static", "order": "none", "elo": 808}
+{"bot": "mc", "eval": "static", "order": "mvv_lva", "elo": 861}
+{"bot": "mc", "eval": "static", "order": "mvv_lva_killers", "elo": 808}

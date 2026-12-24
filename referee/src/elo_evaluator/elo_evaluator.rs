@@ -7,6 +7,10 @@ enum GameResult {Win, Draw, Loss} // from our bot perspective
 const STOCKFISH_MIN_ELO: f64 = 1320.0; 
 const STOCKFISH_MAX_ELO: f64 = 3190.0;
 
+const BLOCKS: usize = 8;
+const WARMUP_BLOCKS: usize = 4;
+const GAMES_PER_BLOCK: usize = 10;
+
 pub struct EloEvaluator<B: IBot> {
     bot: B,
     stockfish_handler: StockfishHandler,
@@ -15,10 +19,11 @@ pub struct EloEvaluator<B: IBot> {
 
 impl<B: IBot> EloEvaluator<B> {
     pub fn new(bot: B) -> Self {
+        let (game, _) = Game::new_with_random_opening(4);
         Self {
             bot,
             stockfish_handler: StockfishHandler::new().unwrap(),
-            game: Game::new_with_random_opening(4),
+            game,
         }
     } 
 
@@ -27,9 +32,9 @@ impl<B: IBot> EloEvaluator<B> {
         let mut estimates = Vec::new();
         self.stockfish_handler.set_elo(STOCKFISH_MIN_ELO as u32).unwrap();
 
-        for block in 0..20 {
+        for block in 0..BLOCKS {
             let mut sum_score = 0.0;
-            for i in 0..20 {
+            for i in 0..GAMES_PER_BLOCK {
                 let our_bot_is_white = i & 1 == 0;
                 sum_score += match self.play_a_game(our_bot_is_white) {
                     GameResult::Win => 1.0, 
@@ -39,8 +44,8 @@ impl<B: IBot> EloEvaluator<B> {
 
             }
 
-            let est = Self::estimate(stockfish_elo, sum_score / 20.0);
-            if block >= 4 {
+            let est = Self::estimate(stockfish_elo, sum_score / GAMES_PER_BLOCK as f64);
+            if block >= WARMUP_BLOCKS {
                 estimates.push(est);
             }
 
@@ -59,10 +64,10 @@ impl<B: IBot> EloEvaluator<B> {
     }
 
     fn play_a_game(&mut self, our_bot_is_white: bool) -> GameResult {
-        self.game = Game::new();
+        let (game, mut uci_moves) = Game::new_with_random_opening(4);
+        self.game = game;
         self.stockfish_handler.new_game().unwrap();
 
-        let mut uci_moves: Vec<String> = Vec::new();
         let mut bot_turn = our_bot_is_white;
 
         while matches!(self.game.game_enum, GameEnum::InAction) {
