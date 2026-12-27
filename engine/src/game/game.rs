@@ -5,7 +5,7 @@ use crate::board::board::Board;
 use crate::board::{BoardState, Piece};
 use crate::board::piece_move::{MoveFlag, PieceMove};
 
-#[derive(Debug)]
+#[derive(Clone, Debug)]
 pub(crate) struct GameState {
     piece_move: PieceMove,
     board_state: BoardState,
@@ -26,6 +26,7 @@ pub enum GameEnum {
     BlackWon,
 }
 
+#[derive(Clone)]
 pub struct Game {
     pub board: Board,
     pub(crate) states: Vec<GameState>,
@@ -46,28 +47,22 @@ impl Game {
         }
     } 
 
-    pub fn new_with_random_opening(random_moves: usize) -> (Game, Vec<String>) {
-        let board = Board::new();
-        let mut hshs = HashMap::new();
-        hshs.insert(board.get_board_hsh(), 1);
-
-        let mut game = Game { board,
-               states: Vec::new(),
-               hshs,
-               game_enum: GameEnum::InAction,
-        };
+    pub fn new_with_random_opening(random_moves: usize) -> Game {
+        let mut game = Game::new();
 
         let mut rng = rand::rng();
-        let mut uci_moves = Vec::new();
         for _ in 0..random_moves {
             let valid_moves = game.board.generate_all_moves();
             let random_move = valid_moves.choose(&mut rng).unwrap();
-            uci_moves.push(game.piece_move_to_uci(random_move));
             game.do_move(random_move);
             game.try_update_game_enum();
         }
 
-        (game, uci_moves)
+        game
+    }
+
+    pub fn get_uci_moves(&self) -> Vec<String> {
+        self.states.iter().map(|state| self.piece_move_to_uci(&state.piece_move)).collect()
     }
 
     pub fn piece_move_to_uci(&self, pm: &PieceMove) -> String {

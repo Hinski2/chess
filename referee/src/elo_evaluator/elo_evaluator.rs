@@ -7,9 +7,10 @@ enum GameResult {Win, Draw, Loss} // from our bot perspective
 const STOCKFISH_MIN_ELO: f64 = 1320.0; 
 const STOCKFISH_MAX_ELO: f64 = 3190.0;
 
-const BLOCKS: usize = 8;
+const BLOCKS: usize = 24;
 const WARMUP_BLOCKS: usize = 4;
 const GAMES_PER_BLOCK: usize = 10;
+const OPENING_MOVES: usize = 4;
 
 pub struct EloEvaluator<B: IBot> {
     bot: B,
@@ -19,11 +20,10 @@ pub struct EloEvaluator<B: IBot> {
 
 impl<B: IBot> EloEvaluator<B> {
     pub fn new(bot: B) -> Self {
-        let (game, _) = Game::new_with_random_opening(4);
         Self {
             bot,
             stockfish_handler: StockfishHandler::new().unwrap(),
-            game,
+            game: Game::new(),
         }
     } 
 
@@ -34,14 +34,16 @@ impl<B: IBot> EloEvaluator<B> {
 
         for block in 0..BLOCKS {
             let mut sum_score = 0.0;
-            for i in 0..GAMES_PER_BLOCK {
-                let our_bot_is_white = i & 1 == 0;
-                sum_score += match self.play_a_game(our_bot_is_white) {
-                    GameResult::Win => 1.0, 
-                    GameResult::Loss => 0.0, 
-                    GameResult::Draw => 0.5,
-                };
-
+            for _ in 0..GAMES_PER_BLOCK / 2 {
+                let opening = Game::new_with_random_opening(OPENING_MOVES);
+                for our_bot_is_white in [true, false] {
+                    self.game = opening.clone();
+                    sum_score += match self.play_a_game(our_bot_is_white) {
+                        GameResult::Win => 1.0, 
+                        GameResult::Loss => 0.0, 
+                        GameResult::Draw => 0.5,
+                    };
+                }
             }
 
             let est = Self::estimate(stockfish_elo, sum_score / GAMES_PER_BLOCK as f64);
@@ -64,8 +66,7 @@ impl<B: IBot> EloEvaluator<B> {
     }
 
     fn play_a_game(&mut self, our_bot_is_white: bool) -> GameResult {
-        let (game, mut uci_moves) = Game::new_with_random_opening(4);
-        self.game = game;
+        let mut uci_moves = self.game.get_uci_moves();
         self.stockfish_handler.new_game().unwrap();
 
         let mut bot_turn = our_bot_is_white;

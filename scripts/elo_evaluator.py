@@ -11,24 +11,31 @@ ROOT = Path(__file__).resolve().parent.parent
 RESULTS_DIR = ROOT / "results"
 
 RANDOM_BOT, MC_BOT, MIN_MAX_BOT, ALFA_BETA_BOT = "random", "mc", "min_max", "alfa_beta"
-BOTS = [RANDOM_BOT, MC_BOT, MIN_MAX_BOT, ALFA_BETA_BOT]
+# BOTS = [RANDOM_BOT, MC_BOT, MIN_MAX_BOT, ALFA_BETA_BOT]
 
-EVALS = [
-    {"eval": "static"},
-    # {"eval": "monte_carlo", "itr": 100}, # TODO
-]
+# EVALS = [
+#     {"eval": "static"},
+#     # {"eval": "monte_carlo", "itr": 100}, # TODO
+# ]
 
-MOVE_ORDERS = ["none", "mvv_lva", "mvv_lva_killers"]
-DEPTHS = [1, 2, 3, 4]
+# MOVE_ORDERS = ["none", "mvv_lva", "mvv_lva_killers"]
+# DEPTHS = [1, 2, 3, 4]
+DEPTHS = [1, 2, 3, 4, 5]
 
 def bot_configs():
+    # yield {"bot": RANDOM_BOT}
+
+    # for ev, order in itertools.product(EVALS, MOVE_ORDERS):
+    #     yield {"bot": MC_BOT, **ev, "order": order}
+
+    # for bot, ev, order, depth in itertools.product([MIN_MAX_BOT, ALFA_BETA_BOT], EVALS, MOVE_ORDERS, DEPTHS):
+    #     yield {"bot": bot, **ev, "order": order, "depth": depth}
+
+    for depth in DEPTHS:
+        yield {"bot": ALFA_BETA_BOT, "eval": "static", "order": "mvv_lva", "depth": depth}
+
+    yield {"bot": MIN_MAX_BOT, "eval": "static", "order": "none", "depth": 3}
     yield {"bot": RANDOM_BOT}
-
-    for ev, order in itertools.product(EVALS, MOVE_ORDERS):
-        yield {"bot": MC_BOT, **ev, "order": order}
-
-    for bot, ev, order, depth in itertools.product([MIN_MAX_BOT, ALFA_BETA_BOT], EVALS, MOVE_ORDERS, DEPTHS):
-        yield {"bot": bot, **ev, "order": order, "depth": depth}
 
 
 def to_args(config):
