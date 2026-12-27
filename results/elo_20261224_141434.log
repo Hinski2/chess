@@ -1,0 +1,280 @@
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva_killers', 'depth': 4}
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva_killers --depth 4`
+block 0, elo: 1320
+block 1, elo: 1427.538124917032
+block 2, elo: 1357.5634963777275
+block 3, elo: 1287.5634963777275
+block 4, elo: 1390.4365036222725
+block 5, elo: 1390
+block 6, elo: 1424.8600702875601
+block 7, elo: 1354.5634963777275
+estimated elo: 1389
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva_killers', 'depth': 3}
+    Finished `release` profile [optimized] target(s) in 0.03s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva_killers --depth 3`
+block 0, elo: 1018.6689333365554
+block 1, elo: 1079.176003468815
+block 2, elo: 1212.461875082968
+block 3, elo: 1390.4365036222725
+block 4, elo: 1282.461875082968
+block 5, elo: 1212.461875082968
+block 6, elo: 1249.5634963777275
+block 7, elo: 1320
+estimated elo: 1266
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva_killers', 'depth': 2}
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva_killers --depth 2`
+block 0, elo: 808.4985596188685
+block 1, elo: 1079.176003468815
+block 2, elo: 938.30299622427
+block 3, elo: 808.4985596188685
+block 4, elo: 808.4985596188685
+block 5, elo: 808.4985596188685
+block 6, elo: 808.4985596188685
+block 7, elo: 808.4985596188685
+estimated elo: 808
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva_killers', 'depth': 1}
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva_killers --depth 1`
+block 0, elo: 808.4985596188685
+block 1, elo: 808.4985596188685
+block 2, elo: 808.4985596188685
+block 3, elo: 808.4985596188685
+block 4, elo: 808.4985596188685
+block 5, elo: 808.4985596188685
+block 6, elo: 808.4985596188685
+block 7, elo: 808.4985596188685
+estimated elo: 808
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 4}
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 4`
+block 0, elo: 1249.5634963777275
+block 1, elo: 1172.8092858821622
+block 2, elo: 1354.8600702875601
+block 3, elo: 1207.8092858821622
+block 4, elo: 1320
+block 5, elo: 1467.1907141178376
+block 6, elo: 1467
+block 7, elo: 1319.8092858821622
+estimated elo: 1393
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 3}
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 3`
+block 0, elo: 1212.461875082968
+block 1, elo: 1212.461875082968
+block 2, elo: 1129.151498112135
+block 3, elo: 1079.176003468815
+block 4, elo: 1249.5634963777275
+block 5, elo: 1079.176003468815
+block 6, elo: 1172.8092858821622
+block 7, elo: 1212.461875082968
+estimated elo: 1178
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 2}
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 2`
+block 0, elo: 808.4985596188685
+block 1, elo: 808.4985596188685
+block 2, elo: 808.4985596188685
+block 3, elo: 808.4985596188685
+block 4, elo: 938.30299622427
+block 5, elo: 1212.461875082968
+block 6, elo: 938.30299622427
+block 7, elo: 808.4985596188685
+estimated elo: 974
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 1}
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 1`
+block 0, elo: 808.4985596188685
+block 1, elo: 808.4985596188685
+block 2, elo: 808.4985596188685
+block 3, elo: 808.4985596188685
+block 4, elo: 808.4985596188685
+block 5, elo: 808.4985596188685
+block 6, elo: 808.4985596188685
+block 7, elo: 808.4985596188685
+estimated elo: 808
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'none', 'depth': 4}
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/elo --bot alfa_beta --eval static --order none --depth 4`
+block 0, elo: 1249.5634963777275
+block 1, elo: 1427.538124917032
+block 2, elo: 1357.5634963777275
+block 3, elo: 1210.8092858821622
+block 4, elo: 1212.461875082968
+block 5, elo: 1390.4365036222725
+block 6, elo: 1497.538124917032
+block 7, elo: 1257.176003468815
+estimated elo: 1339
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'none', 'depth': 3}
+    Finished `release` profile [optimized] target(s) in 0.03s
+     Running `target/release/elo --bot alfa_beta --eval static --order none --depth 3`
+block 0, elo: 1172.8092858821622
+block 1, elo: 938.30299622427
+block 2, elo: 808.4985596188685
+block 3, elo: 1172.8092858821622
+block 4, elo: 1249.5634963777275
+block 5, elo: 1212.461875082968
+block 6, elo: 1079.176003468815
+block 7, elo: 1129.151498112135
+estimated elo: 1167
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'none', 'depth': 2}
+    Finished `release` profile [optimized] target(s) in 0.04s
+     Running `target/release/elo --bot alfa_beta --eval static --order none --depth 2`
+block 0, elo: 808.4985596188685
+block 1, elo: 1079.176003468815
+block 2, elo: 808.4985596188685
+block 3, elo: 938.30299622427
+block 4, elo: 808.4985596188685
+block 5, elo: 1079.176003468815
+block 6, elo: 1079.176003468815
+block 7, elo: 808.4985596188685
+estimated elo: 943
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'none', 'depth': 1}
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/elo --bot alfa_beta --eval static --order none --depth 1`
+block 0, elo: 808.4985596188685
+block 1, elo: 808.4985596188685
+block 2, elo: 808.4985596188685
+block 3, elo: 938.30299622427
+block 4, elo: 808.4985596188685
+block 5, elo: 808.4985596188685
+block 6, elo: 808.4985596188685
+block 7, elo: 808.4985596188685
+estimated elo: 808
+
+=== {'bot': 'min_max', 'eval': 'static', 'order': 'mvv_lva_killers', 'depth': 4}
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running `target/release/elo --bot min_max --eval static --order mvv_lva_killers --depth 4`
+block 0, elo: 1467.1907141178376
+block 1, elo: 1396.5634963777275
+block 2, elo: 1504.538124917032
+block 3, elo: 1505
+block 4, elo: 1357.8092858821622
+block 5, elo: 1505.1907141178376
+block 6, elo: 1357.8092858821622
+block 7, elo: 1598.823996531185
+estimated elo: 1454
+
+=== {'bot': 'min_max', 'eval': 'static', 'order': 'mvv_lva_killers', 'depth': 3}
+    Finished `release` profile [optimized] target(s) in 0.03s
+     Running `target/release/elo --bot min_max --eval static --order mvv_lva_killers --depth 3`
+block 0, elo: 1354.8600702875601
+block 1, elo: 1247.461875082968
+block 2, elo: 1212.461875082968
+block 3, elo: 1129.151498112135
+block 4, elo: 1129.151498112135
+block 5, elo: 1249.5634963777275
+block 6, elo: 1129.151498112135
+block 7, elo: 1079.176003468815
+estimated elo: 1146
+
+=== {'bot': 'min_max', 'eval': 'static', 'order': 'mvv_lva_killers', 'depth': 2}
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running `target/release/elo --bot min_max --eval static --order mvv_lva_killers --depth 2`
+block 0, elo: 1172.8092858821622
+block 1, elo: 1079.176003468815
+block 2, elo: 938.30299622427
+block 3, elo: 1079.176003468815
+block 4, elo: 938.30299622427
+block 5, elo: 1018.6689333365554
+block 6, elo: 1018.6689333365554
+block 7, elo: 938.30299622427
+estimated elo: 978
+
+=== {'bot': 'min_max', 'eval': 'static', 'order': 'mvv_lva_killers', 'depth': 1}
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/elo --bot min_max --eval static --order mvv_lva_killers --depth 1`
+block 0, elo: 808.4985596188685
+block 1, elo: 808.4985596188685
+block 2, elo: 808.4985596188685
+block 3, elo: 808.4985596188685
+block 4, elo: 808.4985596188685
+block 5, elo: 808.4985596188685
+block 6, elo: 808.4985596188685
+block 7, elo: 808.4985596188685
+estimated elo: 808
+
+=== {'bot': 'min_max', 'eval': 'static', 'order': 'mvv_lva', 'depth': 4}
+    Finished `release` profile [optimized] target(s) in 0.03s
+     Running `target/release/elo --bot min_max --eval static --order mvv_lva --depth 4`
+block 0, elo: 1354.8600702875601
+block 1, elo: 1595.823996531185
+block 2, elo: 1448.8092858821622
+block 3, elo: 1301.8092858821622
+block 4, elo: 1390.4365036222725
+block 5, elo: 1460.4365036222725
+block 6, elo: 1219.176003468815
+block 7, elo: 1427.538124917032
+estimated elo: 1374
+
+=== {'bot': 'min_max', 'eval': 'static', 'order': 'mvv_lva', 'depth': 3}
+    Finished `release` profile [optimized] target(s) in 0.03s
+     Running `target/release/elo --bot min_max --eval static --order mvv_lva --depth 3`
+block 0, elo: 808.4985596188685
+block 1, elo: 1079.176003468815
+block 2, elo: 1249.5634963777275
+block 3, elo: 1129.151498112135
+block 4, elo: 1172.8092858821622
+block 5, elo: 1079.176003468815
+block 6, elo: 1249.5634963777275
+block 7, elo: 1079.176003468815
+estimated elo: 1145
+
+=== {'bot': 'min_max', 'eval': 'static', 'order': 'mvv_lva', 'depth': 2}
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running `target/release/elo --bot min_max --eval static --order mvv_lva --depth 2`
+block 0, elo: 1129.151498112135
+block 1, elo: 1079.176003468815
+block 2, elo: 938.30299622427
+block 3, elo: 1079.176003468815
+block 4, elo: 808.4985596188685
+block 5, elo: 938.30299622427
+block 6, elo: 808.4985596188685
+block 7, elo: 808.4985596188685
+estimated elo: 840
+
+=== {'bot': 'min_max', 'eval': 'static', 'order': 'mvv_lva', 'depth': 1}
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/elo --bot min_max --eval static --order mvv_lva --depth 1`
+block 0, elo: 808.4985596188685
+block 1, elo: 808.4985596188685
+block 2, elo: 808.4985596188685
+block 3, elo: 808.4985596188685
+block 4, elo: 808.4985596188685
+block 5, elo: 808.4985596188685
+block 6, elo: 808.4985596188685
+block 7, elo: 808.4985596188685
+estimated elo: 808
+
+=== {'bot': 'min_max', 'eval': 'static', 'order': 'none', 'depth': 4}
+    Finished `release` profile [optimized] target(s) in 0.03s
+     Running `target/release/elo --bot min_max --eval static --order none --depth 4`
+block 0, elo: 1320
+block 1, elo: 1510.848501887865
+block 2, elo: 1403.461875082968
+block 3, elo: 1437.8600702875601
+block 4, elo: 1367.5634963777275
+block 5, elo: 1515.1907141178376
+block 6, elo: 1274.176003468815
+block 7, elo: 1249.5634963777275
+estimated elo: 1351
+skipping {'bot': 'min_max', 'eval': 'static', 'order': 'none', 'depth': 3}
+skipping {'bot': 'min_max', 'eval': 'static', 'order': 'none', 'depth': 2}
+skipping {'bot': 'min_max', 'eval': 'static', 'order': 'none', 'depth': 1}
+skipping {'bot': 'mc', 'eval': 'static', 'order': 'mvv_lva_killers'}
+skipping {'bot': 'mc', 'eval': 'static', 'order': 'mvv_lva'}
+skipping {'bot': 'mc', 'eval': 'static', 'order': 'none'}
+skipping {'bot': 'random'}

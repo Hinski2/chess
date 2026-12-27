@@ -3,6 +3,7 @@ import json
 import os
 import re
 import subprocess
+import sys
 from datetime import datetime
 from pathlib import Path
 
@@ -95,7 +96,11 @@ if __name__ == "__main__":
 
     results = []
     with open(log_path, "w") as log, open(results_path, "w") as results_file:
-        for config in bot_configs():
+        configs = list(bot_configs())
+        if "--reverse" in sys.argv:
+            configs.reverse()
+
+        for config in configs:
             config_json = json.dumps(config, sort_keys=True)
 
             if config_json in computed_configs:
