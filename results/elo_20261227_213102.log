@@ -1,0 +1,76 @@
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 1}
+   Compiling libc v0.2.192
+   Compiling getrandom v0.3.4
+   Compiling zerocopy v0.8.66
+   Compiling cfg-if v1.0.5
+   Compiling rand_core v0.9.5
+   Compiling ppv-lite86 v0.2.21
+   Compiling rand_chacha v0.9.0
+   Compiling rand v0.9.5
+   Compiling engine v0.1.0 (/home/pi/Programowanie/greatProjects/chess/engine)
+   Compiling eval v0.1.0 (/home/pi/Programowanie/greatProjects/chess/eval)
+   Compiling bot v0.1.0 (/home/pi/Programowanie/greatProjects/chess/bot)
+   Compiling referee v0.1.0 (/home/pi/Programowanie/greatProjects/chess/referee)
+   Compiling chess v0.1.0 (/home/pi/Programowanie/greatProjects/chess)
+    Finished `release` profile [optimized] target(s) in 9.90s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 1`
+
+thread 'main' panicked at /home/pi/Programowanie/greatProjects/chess/referee/src/elo_evaluator/elo_evaluator.rs:25:56:
+called `Result::unwrap()` on an `Err` value: Os { code: 2, kind: NotFound, message: "No such file or directory" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+error in config {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 1}: exit code 101
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 2}
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 2`
+
+thread 'main' panicked at /home/pi/Programowanie/greatProjects/chess/referee/src/elo_evaluator/elo_evaluator.rs:25:56:
+called `Result::unwrap()` on an `Err` value: Os { code: 2, kind: NotFound, message: "No such file or directory" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+error in config {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 2}: exit code 101
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 3}
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 3`
+
+thread 'main' panicked at /home/pi/Programowanie/greatProjects/chess/referee/src/elo_evaluator/elo_evaluator.rs:25:56:
+called `Result::unwrap()` on an `Err` value: Os { code: 2, kind: NotFound, message: "No such file or directory" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+error in config {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 3}: exit code 101
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 4}
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 4`
+
+thread 'main' panicked at /home/pi/Programowanie/greatProjects/chess/referee/src/elo_evaluator/elo_evaluator.rs:25:56:
+called `Result::unwrap()` on an `Err` value: Os { code: 2, kind: NotFound, message: "No such file or directory" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+error in config {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 4}: exit code 101
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 5}
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 5`
+
+thread 'main' panicked at /home/pi/Programowanie/greatProjects/chess/referee/src/elo_evaluator/elo_evaluator.rs:25:56:
+called `Result::unwrap()` on an `Err` value: Os { code: 2, kind: NotFound, message: "No such file or directory" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+error in config {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 5}: exit code 101
+
+=== {'bot': 'min_max', 'eval': 'static', 'order': 'none', 'depth': 3}
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running `target/release/elo --bot min_max --eval static --order none --depth 3`
+
+thread 'main' panicked at /home/pi/Programowanie/greatProjects/chess/referee/src/elo_evaluator/elo_evaluator.rs:25:56:
+called `Result::unwrap()` on an `Err` value: Os { code: 2, kind: NotFound, message: "No such file or directory" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+error in config {'bot': 'min_max', 'eval': 'static', 'order': 'none', 'depth': 3}: exit code 101
+
+=== {'bot': 'random'}
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running `target/release/elo --bot random`
+
+thread 'main' panicked at /home/pi/Programowanie/greatProjects/chess/referee/src/elo_evaluator/elo_evaluator.rs:25:56:
+called `Result::unwrap()` on an `Err` value: Os { code: 2, kind: NotFound, message: "No such file or directory" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+error in config {'bot': 'random'}: exit code 101

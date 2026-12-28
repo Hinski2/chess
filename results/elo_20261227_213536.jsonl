@@ -1,0 +1,7 @@
+{"bot": "alfa_beta", "eval": "static", "order": "mvv_lva", "depth": 1, "elo": 808}
+{"bot": "alfa_beta", "eval": "static", "order": "mvv_lva", "depth": 2, "elo": 845}
+{"bot": "alfa_beta", "eval": "static", "order": "mvv_lva", "depth": 3, "elo": 976}
+{"bot": "alfa_beta", "eval": "static", "order": "mvv_lva", "depth": 4, "elo": 1286}
+{"bot": "alfa_beta", "eval": "static", "order": "mvv_lva", "depth": 5, "elo": 1470}
+{"bot": "min_max", "eval": "static", "order": "none", "depth": 3, "elo": 1084}
+{"bot": "random", "elo": 808}
