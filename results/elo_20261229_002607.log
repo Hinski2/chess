@@ -1,0 +1,208 @@
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 1}
+   Compiling engine v0.1.0 (/home/hinski2/Programowanie/greatProjects/chess/engine)
+   Compiling eval v0.1.0 (/home/hinski2/Programowanie/greatProjects/chess/eval)
+   Compiling bot v0.1.0 (/home/hinski2/Programowanie/greatProjects/chess/bot)
+   Compiling referee v0.1.0 (/home/hinski2/Programowanie/greatProjects/chess/referee)
+   Compiling chess v0.1.0 (/home/hinski2/Programowanie/greatProjects/chess)
+    Finished `release` profile [optimized] target(s) in 1.23s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 1`
+block 0, elo: 808.4985596188685
+block 1, elo: 808.4985596188685
+block 2, elo: 808.4985596188685
+block 3, elo: 808.4985596188685
+block 4, elo: 808.4985596188685
+block 5, elo: 1018.6689333365554
+block 6, elo: 808.4985596188685
+block 7, elo: 808.4985596188685
+block 8, elo: 808.4985596188685
+block 9, elo: 808.4985596188685
+block 10, elo: 808.4985596188685
+block 11, elo: 808.4985596188685
+block 12, elo: 808.4985596188685
+block 13, elo: 808.4985596188685
+block 14, elo: 808.4985596188685
+block 15, elo: 808.4985596188685
+block 16, elo: 808.4985596188685
+block 17, elo: 808.4985596188685
+block 18, elo: 808.4985596188685
+block 19, elo: 808.4985596188685
+block 20, elo: 808.4985596188685
+block 21, elo: 808.4985596188685
+block 22, elo: 808.4985596188685
+block 23, elo: 808.4985596188685
+estimated elo: 819
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 2}
+    Finished `release` profile [optimized] target(s) in 0.03s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 2`
+block 0, elo: 938.30299622427
+block 1, elo: 808.4985596188685
+block 2, elo: 938.30299622427
+block 3, elo: 1172.8092858821622
+block 4, elo: 1172.8092858821622
+block 5, elo: 808.4985596188685
+block 6, elo: 808.4985596188685
+block 7, elo: 808.4985596188685
+block 8, elo: 938.30299622427
+block 9, elo: 938.30299622427
+block 10, elo: 808.4985596188685
+block 11, elo: 808.4985596188685
+block 12, elo: 1079.176003468815
+block 13, elo: 1079.176003468815
+block 14, elo: 1079.176003468815
+block 15, elo: 938.30299622427
+block 16, elo: 808.4985596188685
+block 17, elo: 808.4985596188685
+block 18, elo: 808.4985596188685
+block 19, elo: 938.30299622427
+block 20, elo: 1079.176003468815
+block 21, elo: 938.30299622427
+block 22, elo: 1079.176003468815
+block 23, elo: 938.30299622427
+estimated elo: 933
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 3}
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 3`
+block 0, elo: 1172.8092858821622
+block 1, elo: 1249.5634963777275
+block 2, elo: 1079.176003468815
+block 3, elo: 1079.176003468815
+block 4, elo: 1212.461875082968
+block 5, elo: 808.4985596188685
+block 6, elo: 1129.151498112135
+block 7, elo: 1129.151498112135
+block 8, elo: 1079.176003468815
+block 9, elo: 1285.1399297124399
+block 10, elo: 1249.5634963777275
+block 11, elo: 1129.151498112135
+block 12, elo: 1212.461875082968
+block 13, elo: 1172.8092858821622
+block 14, elo: 1212.461875082968
+block 15, elo: 1018.6689333365554
+block 16, elo: 1320
+block 17, elo: 1212.461875082968
+block 18, elo: 1079.176003468815
+block 19, elo: 938.30299622427
+block 20, elo: 1079.176003468815
+block 21, elo: 1320
+block 22, elo: 1079.176003468815
+block 23, elo: 1079.176003468815
+estimated elo: 1137
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 4}
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 4`
+block 0, elo: 1390.4365036222725
+block 1, elo: 1537.1907141178376
+block 2, elo: 1296.176003468815
+block 3, elo: 1427.538124917032
+block 4, elo: 1187.176003468815
+block 5, elo: 1285.1399297124399
+block 6, elo: 1390.4365036222725
+block 7, elo: 1497.538124917032
+block 8, elo: 1257.176003468815
+block 9, elo: 1390.4365036222725
+block 10, elo: 1199.151498112135
+block 11, elo: 1510.848501887865
+block 12, elo: 1270.176003468815
+block 13, elo: 1320
+block 14, elo: 1172.8092858821622
+block 15, elo: 1354.8600702875601
+block 16, elo: 1502.1907141178376
+block 17, elo: 1354.8092858821622
+block 18, elo: 1355
+block 19, elo: 1355
+block 20, elo: 1355
+block 21, elo: 1502.1907141178376
+block 22, elo: 1354.8092858821622
+block 23, elo: 1284.5634963777275
+estimated elo: 1344
+
+=== {'bot': 'alfa_beta', 'eval': 'static', 'order': 'mvv_lva', 'depth': 5}
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running `target/release/elo --bot alfa_beta --eval static --order mvv_lva --depth 5`
+block 0, elo: 1467.1907141178376
+block 1, elo: 1359.461875082968
+block 2, elo: 1599.823996531185
+block 3, elo: 1298.6689333365553
+block 4, elo: 1510.848501887865
+block 5, elo: 1511
+block 6, elo: 1403.461875082968
+block 7, elo: 1510.538124917032
+block 8, elo: 1545.8600702875601
+block 9, elo: 1475.5634963777275
+block 10, elo: 1405.5634963777275
+block 11, elo: 1440.8600702875601
+block 12, elo: 1681.823996531185
+block 13, elo: 1441.176003468815
+block 14, elo: 1441
+block 15, elo: 1511.4365036222725
+block 16, elo: 1511
+block 17, elo: 1270.176003468815
+block 18, elo: 1831.5014403811315
+block 19, elo: 1450.30299622427
+block 20, elo: 1302.8092858821622
+block 21, elo: 1510.848501887865
+block 22, elo: 1320.151498112135
+block 23, elo: 1427.538124917032
+estimated elo: 1475
+
+=== {'bot': 'min_max', 'eval': 'static', 'order': 'none', 'depth': 3}
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running `target/release/elo --bot min_max --eval static --order none --depth 3`
+block 0, elo: 938.30299622427
+block 1, elo: 1320
+block 2, elo: 1172.8092858821622
+block 3, elo: 1390.4365036222725
+block 4, elo: 1008.30299622427
+block 5, elo: 1018.6689333365554
+block 6, elo: 1079.176003468815
+block 7, elo: 1285.1399297124399
+block 8, elo: 1079.176003468815
+block 9, elo: 1018.6689333365554
+block 10, elo: 1018.6689333365554
+block 11, elo: 1354.8600702875601
+block 12, elo: 1164.151498112135
+block 13, elo: 1079.176003468815
+block 14, elo: 1172.8092858821622
+block 15, elo: 1249.5634963777275
+block 16, elo: 1390.4365036222725
+block 17, elo: 1282.461875082968
+block 18, elo: 1172.8092858821622
+block 19, elo: 1018.6689333365554
+block 20, elo: 1018.6689333365554
+block 21, elo: 1249.5634963777275
+block 22, elo: 1320
+block 23, elo: 1129.151498112135
+estimated elo: 1155
+
+=== {'bot': 'random'}
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running `target/release/elo --bot random`
+block 0, elo: 808.4985596188685
+block 1, elo: 808.4985596188685
+block 2, elo: 808.4985596188685
+block 3, elo: 808.4985596188685
+block 4, elo: 808.4985596188685
+block 5, elo: 808.4985596188685
+block 6, elo: 808.4985596188685
+block 7, elo: 808.4985596188685
+block 8, elo: 808.4985596188685
+block 9, elo: 808.4985596188685
+block 10, elo: 808.4985596188685
+block 11, elo: 808.4985596188685
+block 12, elo: 808.4985596188685
+block 13, elo: 808.4985596188685
+block 14, elo: 808.4985596188685
+block 15, elo: 808.4985596188685
+block 16, elo: 808.4985596188685
+block 17, elo: 808.4985596188685
+block 18, elo: 808.4985596188685
+block 19, elo: 808.4985596188685
+block 20, elo: 808.4985596188685
+block 21, elo: 808.4985596188685
+block 22, elo: 808.4985596188685
+block 23, elo: 808.4985596188685
+estimated elo: 808
